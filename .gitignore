@@ -17,8 +17,8 @@
 **/doc/
 **/lib/
 **/dep/
-**/test/
-**/tests/
+#**/test/
+#**/tests/
 
 # Jars
 *.jar
